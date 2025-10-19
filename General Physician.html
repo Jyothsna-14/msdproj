@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Consult General Physicians</title>
+<style>
+  body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f7f7f7;
+    margin: 0;
+    display: flex;
+    height: 100vh;
+  }
+
+  /* Left panel (doctor list) */
+  .left-panel {
+    width: 55%;
+    overflow-y: auto;
+    padding: 30px;
+    background-color: #f7f7f7;
+  }
+
+  .page-header {
+    margin-bottom: 20px;
+  }
+
+  .page-header h2 {
+    font-size: 24px;
+    color: #111;
+  }
+
+  /* Doctor Card */
+  .doctor-card {
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 15px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+    margin-bottom: 20px;
+  }
+
+  .doctor-info {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .doctor-img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #ddd;
+  }
+
+  .doctor-details h3 {
+    font-size: 18px;
+    margin-bottom: 4px;
+  }
+
+  .doctor-details p {
+    font-size: 14px;
+    color: #444;
+    margin: 2px 0;
+  }
+
+  .experience {
+    color: #2d57a5;
+    font-weight: 600;
+    font-size: 13px;
+  }
+
+  .clinic-info {
+    font-size: 13px;
+    color: #666;
+  }
+
+  .doctor-right {
+    text-align: right;
+  }
+
+  .badge {
+    background-color: #002e5b;
+    color: white;
+    padding: 4px 10px;
+    border-radius: 3px;
+    font-size: 11px;
+    font-weight: 500;
+  }
+
+  .price {
+    font-size: 18px;
+    font-weight: 600;
+    margin: 10px 0;
+  }
+
+  .consult-btn {
+    border: 1px solid #007bff;
+    color: #007bff;
+    background: #f9fbff;
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-weight: 500;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+  }
+
+  .consult-btn:hover {
+    background-color: #007bff;
+    color: white;
+  }
+
+  /* Right panel (appointment iframe) */
+  .right-panel {
+    width: 45%;
+    border-left: 2px solid #ccc;
+    background-color: #fff;
+    display: flex;
+    flex-direction: column;
+  }
+
+  iframe {
+    border: none;
+    width: 100%;
+    height: 100%;
+  }
+
+</style>
+</head>
+<body>
+
+  <!-- Left side doctor list -->
+  <div class="left-panel">
+    <div class="page-header">
+      <h2>Consult General Physicians Online - Internal Medicine Specialists</h2>
+    </div>
+
+    <!-- Doctor 1 -->
+    <div class="doctor-card">
+      <div class="doctor-info">
+        <img src="https://images.apollo247.in/doctors/02842f21-9ed2-419a-bb97-892e8140896a-1710258907711.png?tr=q-80,f-auto,w-100,dpr-2,c-at_max" class="doctor-img">
+        <div class="doctor-details">
+          <h3>Dr. Shaik Abdul Kalam</h3>
+          <p>General Practitioner</p>
+          <p class="experience">3 YEARS • MD (PHYSICIAN)</p>
+          <p>Visakhapatnam</p>
+          <p class="clinic-info">Medimate 24|7 Clinic - Andhra Pradesh, Visakhapatnam</p>
+          <p class="rating">👍 92% (125+ Patients)</p>
+        </div>
+      </div>
+      <div class="doctor-right">
+        <span class="badge">ON TIME GUARANTEE</span>
+        <div class="price">₹560</div>
+        <button class="consult-btn" onclick="loadAppointment('Dr. Shaik Abdul Kalam', '₹560')">Online Consult Available</button>
+      </div>
+    </div>
+
+    <!-- Doctor 2 -->
+    <div class="doctor-card">
+      <div class="doctor-info">
+        <img src="https://images.apollo247.in/doctors/7e34b28f-f6c7-42c4-9abd-2c389131b7aa.jpg?tr=q-80,f-auto,w-100,dpr-2,c-at_max" class="doctor-img">
+        <div class="doctor-details">
+          <h3>Dr. Dhankecha Mayank</h3>
+          <p>General Practitioner</p>
+          <p class="experience">5 YEARS • MBBS</p>
+          <p>Hyderabad</p>
+          <p class="clinic-info">Medimate 24|7 Clinic - Telangana, Hyderabad</p>
+          <p class="rating">👍 94% (210+ Patients)</p>
+        </div>
+      </div>
+      <div class="doctor-right">
+        <span class="badge">ON TIME GUARANTEE</span>
+        <div class="price">₹659</div>
+        <button class="consult-btn" onclick="loadAppointment('Dr. Dhankecha Mayank', '₹659')">Online Consult Available</button>
+      </div>
+    </div>
+
+    <!-- Doctor 3 -->
+    <div class="doctor-card">
+      <div class="doctor-info">
+        <img src="https://images.apollo247.in/doctors/0d7206c6-38de-4cdc-899f-b3056d030cf9-1747382006690.jpg?tr=q-80,f-auto,w-100,dpr-2,c-at_max" class="doctor-img">
+        <div class="doctor-details">
+          <h3>Dr. Rohinipriyanka Reddy</h3>
+          <p>General Practitioner</p>
+          <p class="experience">9 YEARS • MBBS</p>
+          <p>Hyderabad</p>
+          <p class="clinic-info">Medimate 24|7 Clinic - Telangana, Hyderabad</p>
+          <p class="rating">👍 97% (300+ Patients)</p>
+        </div>
+      </div>
+      <div class="doctor-right">
+        <span class="badge">ON TIME GUARANTEE</span>
+        <div class="price">₹660</div>
+        <button class="consult-btn" onclick="loadAppointment('Dr. Rohinipriyanka Reddy', '₹660')">Online Consult Available</button>
+      </div>
+    </div>
+
+    <!-- Doctor 4 -->
+    <div class="doctor-card">
+      <div class="doctor-info">
+        <img src="https://images.apollo247.in/doctors/e5be4bd5-856c-4d81-9756-679f090b5108-1734242539985.jpg?tr=q-80,f-auto,w-100,dpr-2,c-at_max" class="doctor-img">
+        <div class="doctor-details">
+          <h3>Dr. Aditya Narayan</h3>
+          <p>General Physician</p>
+          <p class="experience">7 YEARS • MBBS, MD (Internal Medicine)</p>
+          <p>Chennai</p>
+          <p class="clinic-info">Medimate 24|7 Clinic - Tamil Nadu, Chennai</p>
+          <p class="rating">👍 95% (180+ Patients)</p>
+        </div>
+      </div>
+      <div class="doctor-right">
+        <span class="badge">ON TIME GUARANTEE</span>
+        <div class="price">₹620</div>
+        <button class="consult-btn" onclick="loadAppointment('Dr. Aditya Narayan', '₹620')">Online Consult Available</button>
+      </div>
+    </div>
+
+    <!-- Doctor 5 -->
+    <div class="doctor-card">
+      <div class="doctor-info">
+        <img src="https://images.apollo247.in/doctors/e07c43a8-3c9d-4d0b-858f-c4b7681ff07e.png?tr=q-80,f-auto,w-100,dpr-2,c-at_max" class="doctor-img">
+        <div class="doctor-details">
+          <h3>Dr. Meenakshi Gopinath</h3>
+          <p>General Physician</p>
+          <p class="experience">11 YEARS • MBBS, DNB (General Medicine)</p>
+          <p>Bangalore</p>
+          <p class="clinic-info">Medimate 24|7 Clinic - Karnataka, Bangalore</p>
+          <p class="rating">👍 98% (400+ Patients)</p>
+        </div>
+      </div>
+      <div class="doctor-right">
+        <span class="badge">ON TIME GUARANTEE</span>
+        <div class="price">₹720</div>
+        <button class="consult-btn" onclick="loadAppointment('Dr. Meenakshi Gopinath', '₹720')">Online Consult Available</button>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Right side appointment panel -->
+  <div class="right-panel">
+    <iframe id="appointmentFrame" src=""></iframe>
+  </div>
+
+<script>
+  function loadAppointment(doctorName, price) {
+    const iframe = document.getElementById('appointmentFrame');
+    iframe.src = `appointment.html?doctor=${encodeURIComponent(doctorName)}&price=${encodeURIComponent(price)}`;
+  }
+</script>
+
+</body>
+</html>

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Browse by Health Conditions</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background: #fff;
+        margin: 0;
+        padding: 0;
+    }
+
+    .top-section {
+        background: linear-gradient(180deg, #0d4c84, #23374d); /* Blue gradient */
+        color: white;
+        padding: 40px 20px;
+        text-align: center;
+    }
+
+    .tagline {
+        font-size: 1.8rem;
+        margin-bottom: 10px;
+        font-weight: Bold;
+    }
+
+    
+
+    h2 {
+        font-size: 1.5rem;
+        margin: 20px 0;
+        padding-left: 20px;
+    }
+
+    .health-grid {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr); /* exactly 4 per row */
+        gap: 15px;
+        padding: 0 20px 20px;
+    }
+
+    .health-card {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        background: #f9f9f9;
+        border-radius: 10px;
+        padding: 12px;
+        cursor: pointer;
+        transition: all 0.2s ease-in-out;
+        border: 1px solid #eee;
+    }
+
+    .health-card:hover {
+        background: #fff;
+        box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+    }
+
+    .health-card img {
+        width: 80px;
+        height: 80px;
+        object-fit: contain;
+    }
+
+    .health-card span {
+        font-size: 0.95rem;
+        font-weight: 500;
+    }
+</style>
+</head>
+<body>
+
+<div class="top-section">
+    <div class="tagline">Buy Medicines and Essentials</div>
+   
+</div>
+
+<h2>Browse by Health Conditions</h2>
+
+<div class="health-grid">
+    <div class="health-card" onclick="window.location.href='diabets.html'">
+    
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3Zwmxcdle3M-RV7YUoj1YdTPl1npJ7fdyhA&s" alt="Diabetes">
+    <span>Diabetes Care</span>
+  
+</div>
+<div class="health-card"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwp4q3FkGwbSPxIqEQxHad994u5QIqAZ_rAg&s" alt="Cardiac"><span>Cardiac Care</span></div>
+       <div class="health-card"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQn3fTY_-lZ_ZaLuaiarPK_HMPW6l5wrlqzFw&s" alt="Pain Relief"><span>Pain Relief</span></div>
+           <div class="health-card"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2ScpNlNNai-0whuluw4tvHxTGg_qfmufyWA&s"alt="Dental Care"><span>Dental care</span></div>
+    <div class="health-card"><img src="https://t4.ftcdn.net/jpg/05/39/36/85/360_F_539368546_7JHWIgLXxS01NfYiX0G0I73QeWsmsqVr.jpg" alt="Skin & Hair"><span>Skin & Hair</span></div>
+<div class="health-card"><img src=https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4jjE1WycEJV3ZNiXp1A-Uk347-c5KC_YBlw&s" alt="Respiratory" & Hair"><span>Respiratory</span></div>
+<div class="health-card"><img src=https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNON1ZQbpQ99r_8t-Xpa2uHLDvd83rZbfoqg&s" alt="Stomach care" & Hair"><span>Stomach Care</span></div>
+
+</div>
+
+</body>
+</html>

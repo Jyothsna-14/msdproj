@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Consult Psychologists</title>
+<style>
+  body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f7f7f7;
+    margin: 0;
+    display: flex;
+    height: 100vh;
+  }
+
+  /* Left panel */
+  .left-panel {
+    width: 55%;
+    overflow-y: auto;
+    padding: 30px;
+    background-color: #f7f7f7;
+  }
+
+  .page-header h2 {
+    font-size: 24px;
+    color: #111;
+    margin-bottom: 20px;
+  }
+
+  .doctor-card {
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 15px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+    margin-bottom: 20px;
+  }
+
+  .doctor-left {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .doctor-img {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #007bff;
+  }
+
+  .doctor-details h3 {
+    font-size: 18px;
+    margin-bottom: 4px;
+  }
+
+  .doctor-details p {
+    font-size: 14px;
+    color: #444;
+    margin: 2px 0;
+  }
+
+  .experience {
+    color: #2d57a5;
+    font-weight: 600;
+    font-size: 13px;
+  }
+
+  .clinic-info {
+    font-size: 13px;
+    color: #666;
+  }
+
+  .doctor-right {
+    text-align: right;
+  }
+
+  .badge {
+    background-color: #002e5b;
+    color: white;
+    padding: 4px 10px;
+    border-radius: 3px;
+    font-size: 11px;
+    font-weight: 500;
+  }
+
+  .price {
+    font-size: 18px;
+    font-weight: 600;
+    margin: 10px 0;
+  }
+
+  .consult-btn {
+    border: 1px solid #007bff;
+    color: #007bff;
+    background: #f9fbff;
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-weight: 500;
+    cursor: pointer;
+    display: inline-block;
+  }
+
+  .consult-btn:hover {
+    background-color: #007bff;
+    color: white;
+  }
+
+  /* Right panel */
+  .right-panel {
+    width: 45%;
+    border-left: 2px solid #ccc;
+    background-color: #fff;
+    display: flex;
+    flex-direction: column;
+  }
+
+  iframe {
+    border: none;
+    width: 100%;
+    height: 100%;
+  }
+</style>
+</head>
+<body>
+
+  <!-- Left panel -->
+  <div class="left-panel">
+    <div class="page-header"><h2>Consult Psychologists Online</h2></div>
+
+    <!-- Doctor 1 -->
+    <div class="doctor-card">
+      <div class="doctor-left">
+        <img src="https://www.docgenie.in/assets/images/doctorspic/deepankarChaudharyDr.jpg" alt="Dr. Ravi Deshmukh" class="doctor-img">
+        <div class="doctor-details">
+          <h3>Dr. Ravi Deshmukh</h3>
+          <p>Psychologist</p>
+          <p class="experience">6 YEARS • MA (Clinical Psychology), PhD</p>
+          <p>Pune</p>
+          <p class="clinic-info">Medimate 24|7 Center - Pune</p>
+        </div>
+      </div>
+      <div class="doctor-right">
+        <span class="badge">ON TIME GUARANTEE</span>
+        <div class="price">₹650</div>
+        <button class="consult-btn" onclick="loadAppointment('Dr. Ravi Deshmukh','₹650')">Online Consult Available</button>
+      </div>
+    </div>
+
+    <!-- Doctor 2 -->
+    <div class="doctor-card">
+      <div class="doctor-left">
+        <img src="https://www.docgenie.in/assets/images/doctorspic/delnazDr.jpg" alt="Dr. Ananya Gupta" class="doctor-img">
+        <div class="doctor-details">
+          <h3>Dr. Ananya Gupta</h3>
+          <p>Psychologist</p>
+          <p class="experience">8 YEARS • MPhil (Clinical Psychology)</p>
+          <p>Delhi</p>
+          <p class="clinic-info">Medimate 24|7 Center - Delhi</p>
+        </div>
+      </div>
+      <div class="doctor-right">
+        <span class="badge">ON TIME GUARANTEE</span>
+        <div class="price">₹700</div>
+        <button class="consult-btn" onclick="loadAppointment('Dr. Ananya Gupta','₹700')">Online Consult Available</button>
+      </div>
+    </div>
+
+    <!-- Doctor 3 -->
+    <div class="doctor-card">
+      <div class="doctor-left">
+        <img src="https://www.docgenie.in/assets/images/doctorspic/vivekBeldeDr.jpg" alt="Dr. Neeraj Sharma" class="doctor-img">
+        <div class="doctor-details">
+          <h3>Dr. Neeraj Sharma</h3>
+          <p>Psychologist</p>
+          <p class="experience">10 YEARS • MA, MPhil (Counselling)</p>
+          <p>Jaipur</p>
+          <p class="clinic-info">Medimate 24|7 Center - Jaipur</p>
+        </div>
+      </div>
+      <div class="doctor-right">
+        <span class="badge">ON TIME GUARANTEE</span>
+        <div class="price">₹750</div>
+        <button class="consult-btn" onclick="loadAppointment('Dr. Neeraj Sharma','₹750')">Online Consult Available</button>
+      </div>
+    </div>
+
+    <!-- Doctor 4 -->
+    <div class="doctor-card">
+      <div class="doctor-left">
+        <img src="https://www.docgenie.in/assets/images/doctorspic/drRichaPrasad.jpg" alt="Dr. Pooja Reddy" class="doctor-img">
+        <div class="doctor-details">
+          <h3>Dr. Pooja Reddy</h3>
+          <p>Psychologist</p>
+          <p class="experience">5 YEARS • MSc (Psychology), PG Diploma in Clinical Practice</p>
+          <p>Hyderabad</p>
+          <p class="clinic-info">Medimate 24|7 Center - Hyderabad</p>
+        </div>
+      </div>
+      <div class="doctor-right">
+        <span class="badge">ON TIME GUARANTEE</span>
+        <div class="price">₹600</div>
+        <button class="consult-btn" onclick="loadAppointment('Dr. Pooja Reddy','₹600')">Online Consult Available</button>
+      </div>
+    </div>
+
+    <!-- Doctor 5 -->
+    <div class="doctor-card">
+      <div class="doctor-left">
+        <img src="https://www.docgenie.in/assets/images/doctorspic/amitaggarwal.jpg" alt="Dr. Mohit Agarwal" class="doctor-img">
+        <div class="doctor-details">
+          <h3>Dr. Mohit Agarwal</h3>
+          <p>Psychologist</p>
+          <p class="experience">9 YEARS • MA (Applied Psychology), PhD</p>
+          <p>Mumbai</p>
+          <p class="clinic-info">Medimate 24|7 Center - Mumbai</p>
+        </div>
+      </div>
+      <div class="doctor-right">
+        <span class="badge">ON TIME GUARANTEE</span>
+        <div class="price">₹800</div>
+        <button class="consult-btn" onclick="loadAppointment('Dr. Mohit Agarwal','₹800')">Online Consult Available</button>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Right panel -->
+  <div class="right-panel">
+    <iframe id="appointmentFrame" src=""></iframe>
+  </div>
+
+<script>
+  function loadAppointment(doctorName, price) {
+    document.getElementById('appointmentFrame').src =
+      `appointment.html?doctor=${encodeURIComponent(doctorName)}&price=${encodeURIComponent(price)}`;
+  }
+</script>
+
+</body>
+</html>

@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Consult Neurologists</title>
+<style>
+  body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f7f7f7;
+    margin: 0;
+    display: flex;
+    height: 100vh;
+  }
+
+  /* Left panel (doctor list) */
+  .left-panel {
+    width: 55%;
+    overflow-y: auto;
+    padding: 30px;
+    background-color: #f7f7f7;
+  }
+
+  .page-header {
+    margin-bottom: 20px;
+  }
+
+  .page-header h2 {
+    font-size: 24px;
+    color: #111;
+  }
+
+  /* Doctor Card */
+  .doctor-card {
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 15px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+    margin-bottom: 20px;
+  }
+
+  .doctor-left {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .doctor-img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #007bff;
+  }
+
+  .doctor-details h3 {
+    font-size: 18px;
+    margin-bottom: 4px;
+  }
+
+  .doctor-details p {
+    font-size: 14px;
+    color: #444;
+    margin: 2px 0;
+  }
+
+  .experience {
+    color: #2d57a5;
+    font-weight: 600;
+    font-size: 13px;
+  }
+
+  .clinic-info {
+    font-size: 13px;
+    color: #666;
+  }
+
+  .doctor-right {
+    text-align: right;
+  }
+
+  .badge {
+    background-color: #002e5b;
+    color: white;
+    padding: 4px 10px;
+    border-radius: 3px;
+    font-size: 11px;
+    font-weight: 500;
+  }
+
+  .price {
+    font-size: 18px;
+    font-weight: 600;
+    margin: 10px 0;
+  }
+
+  .consult-btn {
+    border: 1px solid #007bff;
+    color: #007bff;
+    background: #f9fbff;
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-weight: 500;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+  }
+
+  .consult-btn:hover {
+    background-color: #007bff;
+    color: white;
+  }
+
+  /* Right panel (appointment iframe) */
+  .right-panel {
+    width: 45%;
+    border-left: 2px solid #ccc;
+    background-color: #fff;
+    display: flex;
+    flex-direction: column;
+  }
+
+  iframe {
+    border: none;
+    width: 100%;
+    height: 100%;
+  }
+</style>
+</head>
+<body>
+
+  <!-- Left panel with doctor list -->
+  <div class="left-panel">
+    <div class="page-header">
+      <h2>Consult Neurologists Online - Brain & Nerves Specialists</h2>
+    </div>
+
+    <!-- Doctor 1 -->
+    <div class="doctor-card">
+      <div class="doctor-left">
+        <img src="https://images.apollo247.in/doctors/273e3377-074e-4170-8827-acd52cf8953e-1752228517597.jpg?tr=q-80,f-auto,w-100,dpr-2,c-at_max" alt="Dr. Ajay" class="doctor-img">
+        <div class="doctor-details">
+          <h3>Dr. Ajay</h3>
+          <p>Neurologist</p>
+          <p class="experience">11 YEARS • MBBS, DNB</p>
+          <p>Delhi</p>
+          <p class="clinic-info">Medimate 24|7 Clinic - Delhi</p>
+        </div>
+      </div>
+      <div class="doctor-right">
+        <span class="badge">ON TIME GUARANTEE</span>
+        <div class="price">₹960</div>
+        <button class="consult-btn" onclick="loadAppointment('Dr. Ajay','₹960')">Online Consult Available</button>
+      </div>
+    </div>
+
+    <!-- Doctor 2 -->
+    <div class="doctor-card">
+      <div class="doctor-left">
+        <img src="https://onboarding-exp-doctor-images.s3.ap-south-1.amazonaws.com/doctor-images/388.jpg" alt="Dr. Manju" class="doctor-img">
+        <div class="doctor-details">
+          <h3>Dr. Manju</h3>
+          <p>Neurologist</p>
+          <p class="experience">10 YEARS • MBBS, MD(Pediatrics)</p>
+          <p>Bangalore</p>
+          <p class="clinic-info">Medimate 24|7 Clinic - Bangalore</p>
+        </div>
+      </div>
+      <div class="doctor-right">
+        <span class="badge">ON TIME GUARANTEE</span>
+        <div class="price">₹659</div>
+        <button class="consult-btn" onclick="loadAppointment('Dr. Manju','₹659')">Online Consult Available</button>
+      </div>
+    </div>
+
+    <!-- Doctor 3 -->
+    <div class="doctor-card">
+      <div class="doctor-left">
+        <img src="https://onboarding-exp-doctor-images.s3.ap-south-1.amazonaws.com/doctor-images/5573.jpg" alt="Dr. Praneeth" class="doctor-img">
+        <div class="doctor-details">
+          <h3>Dr. Praneeth</h3>
+          <p>Neurologist</p>
+          <p class="experience">5 YEARS • MBBS</p>
+          <p>Pune</p>
+          <p class="clinic-info">Medimate 24|7 Clinic - Pune</p>
+        </div>
+      </div>
+      <div class="doctor-right">
+        <span class="badge">ON TIME GUARANTEE</span>
+        <div class="price">₹440</div>
+        <button class="consult-btn" onclick="loadAppointment('Dr. Praneeth','₹440')">Online Consult Available</button>
+      </div>
+    </div>
+
+    <!-- Doctor 4 -->
+    <div class="doctor-card">
+      <div class="doctor-left">
+        <img src="https://docsapp-doctor.s3.us-west-2.amazonaws.com/profile_images/8710.png" alt="Dr. Anju" class="doctor-img">
+        <div class="doctor-details">
+          <h3>Dr. Anju</h3>
+          <p>Neurologist</p>
+          <p class="experience">7 YEARS • MBBS, MS</p>
+          <p>Vishakapatnam</p>
+          <p class="clinic-info">Medimate 24|7 Clinic - Andhra Pradesh, Vishakapatnam</p>
+        </div>
+      </div>
+      <div class="doctor-right">
+        <span class="badge">ON TIME GUARANTEE</span>
+        <div class="price">₹630</div>
+        <button class="consult-btn" onclick="loadAppointment('Dr. Anju','₹630')">Online Consult Available</button>
+      </div>
+    </div>
+
+    <!-- Doctor 5 -->
+    <div class="doctor-card">
+      <div class="doctor-left">
+        <img src="https://docsapp-doctor.s3.us-west-2.amazonaws.com/profile_images/27718.png" alt="Dr. Kiran" class="doctor-img">
+        <div class="doctor-details">
+          <h3>Dr. Kiran</h3>
+          <p>Neurologist</p>
+          <p class="experience">4 YEARS • MBBS</p>
+          <p>Chennai</p>
+          <p class="clinic-info">Medimate 24|7 Clinic - Chennai</p>
+        </div>
+      </div>
+      <div class="doctor-right">
+        <span class="badge">ON TIME GUARANTEE</span>
+        <div class="price">₹650</div>
+        <button class="consult-btn" onclick="loadAppointment('Dr. Kiran','₹650')">Online Consult Available</button>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Right panel -->
+  <div class="right-panel">
+    <iframe id="appointmentFrame" src=""></iframe>
+  </div>
+
+<script>
+  function loadAppointment(doctorName, price) {
+    const iframe = document.getElementById('appointmentFrame');
+    iframe.src = `appointment.html?doctor=${encodeURIComponent(doctorName)}&price=${encodeURIComponent(price)}`;
+  }
+</script>
+
+</body>
+</html>

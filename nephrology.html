@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Consult Nephrologists</title>
+<style>
+  body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f7f7f7;
+    margin: 0;
+    display: flex;
+    height: 100vh;
+  }
+
+  /* Left panel (doctor list) */
+  .left-panel {
+    width: 55%;
+    overflow-y: auto;
+    padding: 30px;
+    background-color: #f7f7f7;
+  }
+
+  .page-header {
+    margin-bottom: 20px;
+  }
+
+  .page-header h2 {
+    font-size: 24px;
+    color: #111;
+  }
+
+  /* Doctor Card */
+  .doctor-card {
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 15px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+    margin-bottom: 20px;
+  }
+
+  .doctor-left {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .doctor-img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #007bff;
+  }
+
+  .doctor-details h3 {
+    font-size: 18px;
+    margin-bottom: 4px;
+  }
+
+  .doctor-details p {
+    font-size: 14px;
+    color: #444;
+    margin: 2px 0;
+  }
+
+  .experience {
+    color: #2d57a5;
+    font-weight: 600;
+    font-size: 13px;
+  }
+
+  .clinic-info {
+    font-size: 13px;
+    color: #666;
+  }
+
+  .doctor-right {
+    text-align: right;
+  }
+
+  .badge {
+    background-color: #002e5b;
+    color: white;
+    padding: 4px 10px;
+    border-radius: 3px;
+    font-size: 11px;
+    font-weight: 500;
+  }
+
+  .price {
+    font-size: 18px;
+    font-weight: 600;
+    margin: 10px 0;
+  }
+
+  .consult-btn {
+    border: 1px solid #007bff;
+    color: #007bff;
+    background: #f9fbff;
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-weight: 500;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+  }
+
+  .consult-btn:hover {
+    background-color: #007bff;
+    color: white;
+  }
+
+  /* Right panel (appointment iframe) */
+  .right-panel {
+    width: 45%;
+    border-left: 2px solid #ccc;
+    background-color: #fff;
+    display: flex;
+    flex-direction: column;
+  }
+
+  iframe {
+    border: none;
+    width: 100%;
+    height: 100%;
+  }
+</style>
+</head>
+<body>
+
+  <!-- Left panel with doctor list -->
+  <div class="left-panel">
+    <div class="page-header">
+      <h2>Consult Nephrologists Online</h2>
+    </div>
+
+    <!-- Doctor 1 -->
+    <div class="doctor-card">
+      <div class="doctor-left">
+        <img src="https://www.docgenie.in/assets/images/doctorspic/harshvardhanDr.jpg" alt="Dr. Karthik Nambiar" class="doctor-img">
+        <div class="doctor-details">
+          <h3>Dr. Karthik Nambiar</h3>
+          <p>Nephrologist</p>
+          <p class="experience">9 YEARS • MBBS, MD (Internal Medicine), DM (Nephrology)</p>
+          <p>Chennai</p>
+          <p class="clinic-info">Medimate 24|7 Nephrology Clinic - Chennai</p>
+        </div>
+      </div>
+      <div class="doctor-right">
+        <span class="badge">ON TIME GUARANTEE</span>
+        <div class="price">₹900</div>
+        <button class="consult-btn" onclick="loadAppointment('Dr. Karthik Nambiar','₹900')">Online Consult Available</button>
+      </div>
+    </div>
+
+    <!-- Doctor 2 -->
+    <div class="doctor-card">
+      <div class="doctor-left">
+        <img src="https://www.docgenie.in/assets/images/doctorspic/sumaKunchurDr.jpg" alt="Dr. Neha Suri" class="doctor-img">
+        <div class="doctor-details">
+          <h3>Dr. Neha Suri</h3>
+          <p>Nephrologist</p>
+          <p class="experience">7 YEARS • MBBS, MD (General Medicine), DM (Nephrology)</p>
+          <p>Delhi</p>
+          <p class="clinic-info">Medimate 24|7 Nephrology Center - Delhi</p>
+        </div>
+      </div>
+      <div class="doctor-right">
+        <span class="badge">ON TIME GUARANTEE</span>
+        <div class="price">₹820</div>
+        <button class="consult-btn" onclick="loadAppointment('Dr. Neha Suri','₹820')">Online Consult Available</button>
+      </div>
+    </div>
+
+    <!-- Doctor 3 -->
+    <div class="doctor-card">
+      <div class="doctor-left">
+        <img src="https://www.docgenie.in/assets/images/doctorspic/vijaygiriGusaiDr.jpg" alt="Dr. Rajesh Mehta" class="doctor-img">
+        <div class="doctor-details">
+          <h3>Dr. Rajesh Mehta</h3>
+          <p>Nephrologist</p>
+          <p class="experience">11 YEARS • MBBS, MD (Medicine), DM (Nephrology)</p>
+          <p>Mumbai</p>
+          <p class="clinic-info">Medimate 24|7 Kidney Care Clinic - Mumbai</p>
+        </div>
+      </div>
+      <div class="doctor-right">
+        <span class="badge">ON TIME GUARANTEE</span>
+        <div class="price">₹950</div>
+        <button class="consult-btn" onclick="loadAppointment('Dr. Rajesh Mehta','₹950')">Online Consult Available</button>
+      </div>
+    </div>
+
+    <!-- Doctor 4 -->
+    <div class="doctor-card">
+      <div class="doctor-left">
+        <img src="https://www.docgenie.in/assets/images/doctorspic/swatiAggarwalDr.jpg" alt="Dr. Aisha Thomas" class="doctor-img">
+        <div class="doctor-details">
+          <h3>Dr. Aisha Thomas</h3>
+          <p>Nephrologist</p>
+          <p class="experience">8 YEARS • MBBS, MD (Internal Medicine), DNB (Nephrology)</p>
+          <p>Bangalore</p>
+          <p class="clinic-info">Medimate 24|7 Renal Health Clinic - Bangalore</p>
+        </div>
+      </div>
+      <div class="doctor-right">
+        <span class="badge">ON TIME GUARANTEE</span>
+        <div class="price">₹880</div>
+        <button class="consult-btn" onclick="loadAppointment('Dr. Aisha Thomas','₹880')">Online Consult Available</button>
+      </div>
+    </div>
+
+    <!-- Doctor 5 -->
+    <div class="doctor-card">
+      <div class="doctor-left">
+        <img src="https://www.docgenie.in/assets/images/doctorspic/anupamDr.jpg" alt="Dr. Sandeep Reddy" class="doctor-img">
+        <div class="doctor-details">
+          <h3>Dr. Sandeep Reddy</h3>
+          <p>Nephrologist</p>
+          <p class="experience">10 YEARS • MBBS, MD (Medicine), DM (Nephrology)</p>
+          <p>Hyderabad</p>
+          <p class="clinic-info">Medimate 24|7 Kidney Care Center - Hyderabad</p>
+        </div>
+      </div>
+      <div class="doctor-right">
+        <span class="badge">ON TIME GUARANTEE</span>
+        <div class="price">₹910</div>
+        <button class="consult-btn" onclick="loadAppointment('Dr. Sandeep Reddy','₹910')">Online Consult Available</button>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Right panel -->
+  <div class="right-panel">
+    <iframe id="appointmentFrame" src=""></iframe>
+  </div>
+
+<script>
+  function loadAppointment(doctorName, price) {
+    const iframe = document.getElementById('appointmentFrame');
+    iframe.src = `appointment.html?doctor=${encodeURIComponent(doctorName)}&price=${encodeURIComponent(price)}`;
+  }
+</script>
+
+</body>
+</html>

@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Consult Orthopaedics</title>
+<style>
+  body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f7f7f7;
+    margin: 0;
+    display: flex;
+    height: 100vh;
+  }
+
+  /* Left panel */
+  .left-panel {
+    width: 55%;
+    overflow-y: auto;
+    padding: 30px;
+    background-color: #f7f7f7;
+  }
+
+  .page-header h2 {
+    font-size: 24px;
+    color: #111;
+    margin-bottom: 20px;
+  }
+
+  .doctor-card {
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 15px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+    margin-bottom: 20px;
+  }
+
+  .doctor-left {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .doctor-img {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #007bff;
+  }
+
+  .doctor-details h3 {
+    font-size: 18px;
+    margin-bottom: 4px;
+  }
+
+  .doctor-details p {
+    font-size: 14px;
+    color: #444;
+    margin: 2px 0;
+  }
+
+  .experience {
+    color: #2d57a5;
+    font-weight: 600;
+    font-size: 13px;
+  }
+
+  .clinic-info {
+    font-size: 13px;
+    color: #666;
+  }
+
+  .doctor-right {
+    text-align: right;
+  }
+
+  .badge {
+    background-color: #002e5b;
+    color: white;
+    padding: 4px 10px;
+    border-radius: 3px;
+    font-size: 11px;
+    font-weight: 500;
+  }
+
+  .price {
+    font-size: 18px;
+    font-weight: 600;
+    margin: 10px 0;
+  }
+
+  .consult-btn {
+    border: 1px solid #007bff;
+    color: #007bff;
+    background: #f9fbff;
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-weight: 500;
+    cursor: pointer;
+    display: inline-block;
+  }
+
+  .consult-btn:hover {
+    background-color: #007bff;
+    color: white;
+  }
+
+  /* Right panel */
+  .right-panel {
+    width: 45%;
+    border-left: 2px solid #ccc;
+    background-color: #fff;
+    display: flex;
+    flex-direction: column;
+  }
+
+  iframe {
+    border: none;
+    width: 100%;
+    height: 100%;
+  }
+</style>
+</head>
+<body>
+
+  <!-- Left panel -->
+  <div class="left-panel">
+    <div class="page-header">
+      <h2>Consult Orthopaedics Online</h2>
+    </div>
+
+    <!-- Doctor 1 -->
+    <div class="doctor-card">
+      <div class="doctor-left">
+        <img src="https://images.apollo247.in/doctors/1698829947214.png?tr=w-74,c-at_max,f-auto,q=80,dpr-2" alt="Dr. Kiran" class="doctor-img">
+        <div class="doctor-details">
+          <h3>Dr. Kiran</h3>
+          <p>Orthopaedics</p>
+          <p class="experience">4 YEARS • MBBS, DIP(Orthopaedics)</p>
+          <p>New Delhi</p>
+          <p class="clinic-info">Medimate 24|7 Clinic - New Delhi</p>
+        </div>
+      </div>
+      <div class="doctor-right">
+        <span class="badge">ON TIME GUARANTEE</span>
+        <div class="price">₹560</div>
+        <button class="consult-btn" onclick="loadAppointment('Dr. Kiran','₹560')">Online Consult Available</button>
+      </div>
+    </div>
+
+    <!-- Doctor 2 -->
+    <div class="doctor-card">
+      <div class="doctor-left">
+        <img src="https://images.apollo247.in/doctors/-1726219097899.png?tr=q-80,f-auto,w-100,dpr-2,c-at_max" alt="Dr. Arjun" class="doctor-img">
+        <div class="doctor-details">
+          <h3>Dr. Arjun</h3>
+          <p>Orthopaedics</p>
+          <p class="experience">6 YEARS • MBBS, DIPLOMO in Orthopaedics</p>
+          <p>Delhi</p>
+          <p class="clinic-info">Medimate 24|7 Clinic - Delhi</p>
+        </div>
+      </div>
+      <div class="doctor-right">
+        <span class="badge">ON TIME GUARANTEE</span>
+        <div class="price">₹759</div>
+        <button class="consult-btn" onclick="loadAppointment('Dr. Arjun','₹759')">Online Consult Available</button>
+      </div>
+    </div>
+
+    <!-- Doctor 3 -->
+    <div class="doctor-card">
+      <div class="doctor-left">
+        <img src="https://images.apollo247.in/doctors/e68e3384-51ac-490d-99c8-f7fe0e097992-1752733408676.jpeg?tr=q-80,f-auto,w-100,dpr-2,c-at_max" alt="Dr. Mayya" class="doctor-img">
+        <div class="doctor-details">
+          <h3>Dr. Mayya</h3>
+          <p>Orthopaedics</p>
+          <p class="experience">8 YEARS • MBBS, MS (Orthopaedics)</p>
+          <p>Pune</p>
+          <p class="clinic-info">Medimate 24|7 Clinic - Pune</p>
+        </div>
+      </div>
+      <div class="doctor-right">
+        <span class="badge">ON TIME GUARANTEE</span>
+        <div class="price">$940</div>
+        <button class="consult-btn" onclick="loadAppointment('Dr. Mayya','$940')">Online Consult Available</button>
+      </div>
+    </div>
+
+    <!-- Doctor 4 -->
+    <div class="doctor-card">
+      <div class="doctor-left">
+        <img src="https://images.apollo247.in/doctors/4d0eef2d-0f96-4bff-b3f3-772f2e865ea6-1727186166636.jpg?tr=q-80,f-auto,w-100,dpr-2,c-at_max" alt="Dr. Krishna" class="doctor-img">
+        <div class="doctor-details">
+          <h3>Dr. Krishna</h3>
+          <p>Orthopaedics</p>
+          <p class="experience">7 YEARS • MBBS, DIP</p>
+          <p>Vishakapatnam</p>
+          <p class="clinic-info">Medimate 24|7 Clinic - Andhra Pradesh, Vishakapatnam</p>
+        </div>
+      </div>
+      <div class="doctor-right">
+        <span class="badge">ON TIME GUARANTEE</span>
+        <div class="price">$430</div>
+        <button class="consult-btn" onclick="loadAppointment('Dr. Krishna','$430')">Online Consult Available</button>
+      </div>
+    </div>
+
+    <!-- Doctor 5 -->
+    <div class="doctor-card">
+      <div class="doctor-left">
+        <img src="https://images.apollo247.in/doctors/b79bd4a5-6325-4f95-969b-2f1552bb0a7a-1736271335720.png?tr=q-80,f-auto,w-100,dpr-2,c-at_max" alt="Dr. Swetha" class="doctor-img">
+        <div class="doctor-details">
+          <h3>Dr. Swetha</h3>
+          <p>Orthopaedics</p>
+          <p class="experience">4 YEARS • MBBS</p>
+          <p>Chennai</p>
+          <p class="clinic-info">Medimate 24|7 Clinic - Chennai</p>
+        </div>
+      </div>
+      <div class="doctor-right">
+        <span class="badge">ON TIME GUARANTEE</span>
+        <div class="price">$650</div>
+        <button class="consult-btn" onclick="loadAppointment('Dr. Swetha','$650')">Online Consult Available</button>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Right panel -->
+  <div class="right-panel">
+    <iframe id="appointmentFrame" src=""></iframe>
+  </div>
+
+<script>
+  function loadAppointment(doctorName, price) {
+    document.getElementById('appointmentFrame').src =
+      `appointment.html?doctor=${encodeURIComponent(doctorName)}&price=${encodeURIComponent(price)}`;
+  }
+</script>
+
+</body>
+</html>

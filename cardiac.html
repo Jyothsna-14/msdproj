@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Two Product Cards</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background: #fff;
+        margin: 0;
+        padding: 10px;
+    }
+
+    .product-grid {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 15px;
+    }
+
+    .product-card {
+        background: white;
+        border-radius: 6px;
+        padding: 10px;
+        box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+        text-align: center;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+    }
+
+    .product-card img {
+        max-width: 100%;
+        height: 120px;
+        object-fit: contain;
+        margin-bottom: 8px;
+    }
+
+    .product-name {
+        font-size: 0.9rem;
+        color: #333;
+        margin-bottom: 5px;
+        min-height: 30px;
+        line-height: 1.2;
+    }
+
+    .price {
+        font-weight: bold;
+        font-size: 1rem;
+        margin-bottom: 8px;
+    }
+
+    .add-btn, .buy-btn {
+        border: none;
+        padding: 8px;
+        border-radius: 4px;
+        cursor: pointer;
+        font-size: 0.85rem;
+        margin-top: 5px;
+    }
+
+    .add-btn {
+        background-color: #004d40;
+        color: white;
+    }
+
+    .add-btn:hover {
+        background-color: #00332c;
+    }
+
+    .buy-btn {
+        background-color: #004d40;
+        color: white;
+    }
+
+    .buy-btn:hover {
+        background-color: #00332c;
+    }
+</style>
+</head>
+<body>
+
+<div class="product-grid">
+    <div class="product-card">
+        <img src="https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcQpoqXGMgzy3FhVOKJAya2dtM1oK9_Ns0UU34Jqux8ELDdODYAOkViw4x83iXd0MlS2kqs6H7wmOJflgPnc0OtH02SRmC6GZZP2PGKR0HUN2H9gVQv1-RbpxNrfxpfOaK3A81XlsQ&usqp=CAc" alt="himalaya-arjuna-capsule">
+        <div class="product-name">himalaya-arjuna-capsule-60s</div>
+        <div class="price">₹799</div>
+        <button class="add-btn">Add</button>
+        <button class="buy-btn">Buy</button>
+    </div>
+
+    <div class="product-card">
+        <img src="https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcSjTh4Ma2JJYVbJGPO0RJZDr4orOPxADGgieO8qfHcqP5HcXwtkCEGhgWxblpBS3ySaetnilM22cfMTzqcOlWeQfT5V7Z0l6LznhR3BP1g&usqp=CAc" alt="deep-sea-fish-oil">
+        <div class="product-name">deep-sea-fish-oil-lemon-flavoured-2500-mg-60-softgels</div>
+        <div class="price">₹2120</div>
+        <button class="add-btn">Add</button>
+        <button class="buy-btn">Buy</button>
+    </div>
+
+    <div class="product-card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8KlNte6TPtL8puSwPqP2Cs4Y3VZ42A7c75A&s" alt="sbl-rauwolfia-serpentina-mother-tincture-30-ml">
+        <div class="product-name">sbl-rauwolfia-serpentina-mother-tincture-30-ml</div>
+        <div class="price">₹1089</div>
+        <button class="add-btn">Add</button>
+        <button class="buy-btn">Buy</button>
+    </div>
+
+    <div class="product-card">
+        <img src="https://static.meds.cvpharmacy.in/wp-content/uploads/2024/06/10763_3943145b-e17c-400e-9789-4d08b5182c4a_3943145b-e17c-400e-9789-4d08b5182c4a-1.jpg" alt="Sugar Free Gold Plus">
+        <div class="product-name">Sugar Free Gold Plus</div>
+        <div class="price">₹339</div>
+        <button class="add-btn">Add</button>
+        <button class="buy-btn">Buy</button>
+    </div>
+
+    <div class="product-card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVGZLKmzxHo4GCvS07HbIeCZ2a0gOenhlWbQ&s" alt="Test Strips">
+        <div class="product-name">Madhugrit Tablets</div>
+        <div class="price">₹537</div>
+        <button class="add-btn">Add</button>
+        <button class="buy-btn">Buy</button>
+    </div>
+
+    <div class="product-card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSeprELY0DaplQ4E0NH5RQBA5eCHwiVgf5GeQ&s"alt="Test Strips">
+        <div class="product-name">Heel Pain Help Slippers</div>
+        <div class="price">₹637</div>
+        <button class="add-btn">Add</button>
+        <button class="buy-btn">Buy</button>
+    </div>
+
+    <div class="product-card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtboO9HIRLCTEvtjhHnzNC8G9C2rijBIllSw&s"alt="Test Strips">
+        <div class="product-name">Protinex</div>
+        <div class="price">₹937</div>
+        <button class="add-btn">Add</button>
+        <button class="buy-btn">Buy</button>
+    </div>
+
+    <div class="product-card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqxJkP4Zso888UhsOWgryiWglUqxxYBdFWpA&s"alt="Test Strips">
+        <div class="product-name">Zandhu pancharishta</div>
+        <div class="price">₹837</div>
+        <button class="add-btn">Add</button>
+        <button class="buy-btn">Buy</button>
+    </div>
+
+    <div class="product-card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8Y095UkZnSFOEgzSFp3xiD0SrpYm5V-8sIg&s"alt="Test Strips">
+        <div class="product-name">Free Sytle Fibre Sensor</div>
+        <div class="price">₹1037</div>
+        <button class="add-btn">Add</button>
+        <button class="buy-btn">Buy</button>
+    </div>
+
+    <div class="product-card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUfZex8ofYc4bLo4UlOJvBcMe9YQE4I8OgPw&s"alt="Test Strips">
+        <div class="product-name">Metfpormin Actavis</div>
+        <div class="price">₹1057</div>
+        <button class="add-btn">Add</button>
+        <button class="buy-btn">Buy</button>
+    </div>
+
+    <div class="product-card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2DZT_IWtWvkNLjZufFa_Anec4pvcFwxVWVA&s"alt="Test Strips">
+        <div class="product-name">Insulin Pens</div>
+        <div class="price">₹1057</div>
+        <button class="add-btn">Add</button>
+        <button class="buy-btn">Buy</button>
+    </div>
+
+    <div class="product-card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOfLWV4_jf1bTfhdl6ksfHRWkFwFIV9tU7kw&s"alt="Test Strips">
+        <div class="product-name">Gulcophage</div>
+        <div class="price">₹1057</div>
+        <button class="add-btn">Add</button>
+        <button class="buy-btn">Buy</button>
+    </div>
+</div>
+
+
+
+</body>
+</html>

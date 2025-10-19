@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gastroenterology Specialists</title>
+<style>
+  body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f7f7f7;
+    margin: 0;
+    display: flex;
+    height: 100vh;
+  }
+
+  /* Left panel (doctor list) */
+  .left-panel {
+    width: 55%;
+    overflow-y: auto;
+    padding: 30px;
+    background-color: #f7f7f7;
+  }
+
+  .page-header {
+    margin-bottom: 20px;
+  }
+
+  .page-header h2 {
+    font-size: 24px;
+    color: #111;
+  }
+
+  /* Doctor Card */
+  .doctor-card {
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 15px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+    margin-bottom: 20px;
+  }
+
+  .doctor-info {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .doctor-img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #ddd;
+  }
+
+  .doctor-details h3 {
+    font-size: 18px;
+    margin-bottom: 4px;
+  }
+
+  .doctor-details p {
+    font-size: 14px;
+    color: #444;
+    margin: 2px 0;
+  }
+
+  .experience {
+    color: #2d57a5;
+    font-weight: 600;
+    font-size: 13px;
+  }
+
+  .clinic-info {
+    font-size: 13px;
+    color: #666;
+  }
+
+  .doctor-right {
+    text-align: right;
+  }
+
+  .badge {
+    background-color: #002e5b;
+    color: white;
+    padding: 4px 10px;
+    border-radius: 3px;
+    font-size: 11px;
+    font-weight: 500;
+  }
+
+  .price {
+    font-size: 18px;
+    font-weight: 600;
+    margin: 10px 0;
+  }
+
+  .consult-btn {
+    border: 1px solid #007bff;
+    color: #007bff;
+    background: #f9fbff;
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-weight: 500;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+  }
+
+  .consult-btn:hover {
+    background-color: #007bff;
+    color: white;
+  }
+
+  /* Right panel (appointment iframe) */
+  .right-panel {
+    width: 45%;
+    border-left: 2px solid #ccc;
+    background-color: #fff;
+    display: flex;
+    flex-direction: column;
+  }
+
+  iframe {
+    border: none;
+    width: 100%;
+    height: 100%;
+  }
+</style>
+</head>
+<body>
+   <!-- Left side doctor list -->
+   <div class="left-panel">
+     <div class="page-header">
+       <h2>Consult Gastroenterology Specialists</h2>
+     </div>
+  
+
+  <!-- Doctor 1 -->
+  <div class="doctor-card">
+    <div class="doctor-left">
+      <img src="https://images.apollo247.in/doctors/116a4ead-723e-456e-a991-2cb0b32e8ef1-1728981385852.jpg?tr=q-80,f-auto,w-100,dpr-2,c-at_max" alt="Dr. Rajesh Verma" class="doctor-img">
+      <div class="doctor-details">
+        <h3>Dr. Rajesh Verma</h3>
+        <p>Gastroenterologist</p>
+        <p class="experience">8 YEARS • MBBS, MD (Gastroenterology)</p>
+        <p>Mumbai</p>
+        <p class="clinic">Medimate 24|7 Clinic - Mumbai</p>
+      </div>
+    </div>
+    <div class="doctor-right">
+      <span class="badge">ON TIME GUARANTEE</span>
+      <div class="price">₹760</div>
+      <button class="consult-btn" onclick="loadAppointment('Dr. Rajesh Verma', '₹760')">Online Consult Available</button>
+    </div>
+  </div>
+
+  <!-- Doctor 2 -->
+  <div class="doctor-card">
+    <div class="doctor-left">
+      <img src="https://images.apollo247.in/doctors/70d0e671-df79-42d7-bbc0-c571c859767e-1730112370639.jpeg?tr=q-80,f-auto,w-100,dpr-2,c-at_max" alt="Dr. Sneha Raghavan" class="doctor-img">
+      <div class="doctor-details">
+        <h3>Dr. Sneha Raghavan</h3>
+        <p>Gastroenterologist</p>
+        <p class="experience">6 YEARS • MBBS, DM (Gastroenterology)</p>
+        <p>Hyderabad</p>
+        <p class="clinic">Medimate 24|7 Clinic - Hyderabad</p>
+      </div>
+    </div>
+    <div class="doctor-right">
+      <span class="badge">ON TIME GUARANTEE</span>
+      <div class="price">₹660</div>
+      <button class="consult-btn" onclick="loadAppointment('Dr.Sneha Raghavan', '₹660')">Online Consult Available</button>
+    </div>
+  </div>
+
+  <!-- Doctor 3 -->
+  <div class="doctor-card">
+    <div class="doctor-left">
+      <img src="https://images.apollo247.in/doctors/67f6b534-b854-4be2-a885-a79f20ec8c58-1740926787392.jpg?tr=q-80,f-auto,w-100,dpr-2,c-at_max" alt="Dr. Arvind Joshi" class="doctor-img">
+      <div class="doctor-details">
+        <h3>Dr. Arvind Joshi</h3>
+        <p>Gastroenterologist</p>
+        <p class="experience">11 YEARS • MBBS, MD, DM (Gastroenterology)</p>
+        <p>Delhi</p>
+        <p class="clinic">Medimate 24|7 Clinic - Delhi</p>
+      </div>
+    </div>
+    <div class="doctor-right">
+      <span class="badge">ON TIME GUARANTEE</span>
+      <div class="price">₹880</div>
+      <button class="consult-btn" onclick="loadAppointment('Dr.Arvind Joshi', '₹880')">Online Consult Available</button>
+    </div>
+  </div>
+
+  <!-- Doctor 4 -->
+  <div class="doctor-card">
+    <div class="doctor-left">
+      <img src="https://images.apollo247.in/doctors/58e4d1f5-ec47-4ab1-88d2-47350d27ddae-1741070950109.jpg?tr=q-80,f-auto,w-100,dpr-2,c-at_max" alt="Dr. Lakshmi Pillai" class="doctor-img">
+      <div class="doctor-details">
+        <h3>Dr. Lakshmi Pillai</h3>
+        <p>Gastroenterologist</p>
+        <p class="experience">7 YEARS • MBBS, MD (Gastroenterology)</p>
+        <p>Kochi</p>
+        <p class="clinic">Medimate 24|7 Clinic - Kochi</p>
+      </div>
+    </div>
+    <div class="doctor-right">
+      <span class="badge">ON TIME GUARANTEE</span>
+      <div class="price">₹720</div>
+      <button class="consult-btn" onclick="loadAppointment('Dr.Lakshmi Pillavi', '₹720')">Online Consult Available</button>
+    </div>
+  </div>
+
+  <!-- Doctor 5 -->
+  <div class="doctor-card">
+    <div class="doctor-left">
+      <img src="https://images.apollo247.in/doctors/269345dd-09bd-4306-9fa2-c89d76d3fe54-1713449513386.jpeg?tr=q-80,f-auto,w-100,dpr-2,c-at_max" alt="Dr. Amit Kulkarni" class="doctor-img">
+      <div class="doctor-details">
+        <h3>Dr. Amit Kulkarni</h3>
+        <p>Gastroenterologist</p>
+        <p class="experience">9 YEARS • MBBS, MD (Gastroenterology)</p>
+        <p>Pune</p>
+        <p class="clinic">Medimate 24|7 Clinic - Pune</p>
+      </div>
+    </div>
+    <div class="doctor-right">
+      <span class="badge">ON TIME GUARANTEE</span>
+      <div class="price">₹810</div>
+      <button class="consult-btn" onclick="loadAppointment('Dr.Amit Kulkarni', '₹810')">Online Consult Available</button>
+    </div>
+  </div>
+</div>
+  <!-- Right side appointment panel -->
+  <div class="right-panel">
+    <iframe id="appointmentFrame" src=""></iframe>
+  </div>
+
+<script>
+  function loadAppointment(doctorName, price) {
+    const iframe = document.getElementById('appointmentFrame');
+    iframe.src = `appointment.html?doctor=${encodeURIComponent(doctorName)}&price=${encodeURIComponent(price)}`;
+  }
+</script>
+
+</body>
+</html>

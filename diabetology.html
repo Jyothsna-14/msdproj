@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Diabetology Specialists</title>
+<style>
+  body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f7f7f7;
+    margin: 0;
+    display: flex;
+    height: 100vh;
+  }
+
+  /* Left panel (doctor list) */
+  .left-panel {
+    width: 55%;
+    overflow-y: auto;
+    padding: 30px;
+    background-color: #f7f7f7;
+  }
+
+  .page-header {
+    margin-bottom: 20px;
+  }
+
+  .page-header h2 {
+    font-size: 24px;
+    color: #111;
+  }
+
+  /* Doctor Card */
+  .doctor-card {
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 15px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+    margin-bottom: 20px;
+  }
+
+  .doctor-left {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .doctor-img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #007bff;
+  }
+
+  .doctor-details h3 {
+    font-size: 18px;
+    margin-bottom: 4px;
+  }
+
+  .doctor-details p {
+    font-size: 14px;
+    color: #444;
+    margin: 2px 0;
+  }
+
+  .experience {
+    color: #2d57a5;
+    font-weight: 600;
+    font-size: 13px;
+  }
+
+  .clinic-info {
+    font-size: 13px;
+    color: #666;
+  }
+
+  .doctor-right {
+    text-align: right;
+  }
+
+  .badge {
+    background-color: #002e5b;
+    color: white;
+    padding: 4px 10px;
+    border-radius: 3px;
+    font-size: 11px;
+    font-weight: 500;
+  }
+
+  .price {
+    font-size: 18px;
+    font-weight: 600;
+    margin: 10px 0;
+  }
+
+  .consult-btn {
+    border: 1px solid #007bff;
+    color: #007bff;
+    background: #f9fbff;
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-weight: 500;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+  }
+
+  .consult-btn:hover {
+    background-color: #007bff;
+    color: white;
+  }
+
+  /* Right panel (appointment iframe) */
+  .right-panel {
+    width: 45%;
+    border-left: 2px solid #ccc;
+    background-color: #fff;
+    display: flex;
+    flex-direction: column;
+  }
+
+  iframe {
+    border: none;
+    width: 100%;
+    height: 100%;
+  }
+</style>
+</head>
+<body>
+  <!-- Left side doctor list -->
+  <div class="left-panel">
+    <div class="page-header">
+      <h2>Consult Diabetologists Online</h2>
+    </div>
+
+    <!-- Doctor 1 -->
+    <div class="doctor-card">
+      <div class="doctor-left">
+        <img src="https://www.docgenie.in/assets/images/doctorspic/drSanaAbedin.jpg" alt="Dr. Meera Iyer" class="doctor-img">
+        <div class="doctor-details">
+          <h3>Dr. Meera Iyer</h3>
+          <p>Diabetologist</p>
+          <p class="experience">8 YEARS • MBBS, MD, Fellowship in Diabetology</p>
+          <p>Bangalore</p>
+          <p class="clinic-info">Medimate 24|7 Clinic - Bangalore</p>
+        </div>
+      </div>
+      <div class="doctor-right">
+        <span class="badge">ON TIME GUARANTEE</span>
+        <div class="price">₹700</div>
+        <button class="consult-btn" onclick="loadAppointment('Dr. Meera Iyer', '₹700')">Online Consult Available</button>
+      </div>
+    </div>
+
+    <!-- Doctor 2 -->
+    <div class="doctor-card">
+      <div class="doctor-left">
+        <img src="https://www.docgenie.in/assets/images/doctorspic/adarshANDr.jpg" alt="Dr. Ramesh Patel" class="doctor-img">
+        <div class="doctor-details">
+          <h3>Dr. Ramesh Patel</h3>
+          <p>Diabetologist</p>
+          <p class="experience">10 YEARS • MBBS, MD (Endocrinology)</p>
+          <p>Ahmedabad</p>
+          <p class="clinic-info">Medimate 24|7 Clinic - Ahmedabad</p>
+        </div>
+      </div>
+      <div class="doctor-right">
+        <span class="badge">ON TIME GUARANTEE</span>
+        <div class="price">₹850</div>
+        <button class="consult-btn" onclick="loadAppointment('Dr. Ramesh Patel', '₹850')">Online Consult Available</button>
+      </div>
+    </div>
+
+    <!-- Doctor 3 -->
+    <div class="doctor-card">
+      <div class="doctor-left">
+        <img src="https://www.docgenie.in/assets/images/doctorspic/meenaGnanasekharanDr.jpg" alt="Dr. Sneha Rao" class="doctor-img">
+        <div class="doctor-details">
+          <h3>Dr. Sneha Rao</h3>
+          <p>Diabetologist</p>
+          <p class="experience">6 YEARS • MBBS, Diploma in Diabetology</p>
+          <p>Chennai</p>
+          <p class="clinic-info">Medimate 24|7 Clinic - Chennai</p>
+        </div>
+      </div>
+      <div class="doctor-right">
+        <span class="badge">ON TIME GUARANTEE</span>
+        <div class="price">₹600</div>
+        <button class="consult-btn" onclick="loadAppointment('Dr. Sneha Rao', '₹600')">Online Consult Available</button>
+      </div>
+    </div>
+
+    <!-- Doctor 4 -->
+    <div class="doctor-card">
+      <div class="doctor-left">
+        <img src="https://www.docgenie.in/assets/images/doctorspic/sandeshPasumarthyDr.jpg" alt="Dr. Anil George" class="doctor-img">
+        <div class="doctor-details">
+          <h3>Dr. Anil George</h3>
+          <p>Diabetologist</p>
+          <p class="experience">12 YEARS • MBBS, MD (General Medicine)</p>
+          <p>Delhi</p>
+          <p class="clinic-info">Medimate 24|7 Clinic - Delhi</p>
+        </div>
+      </div>
+      <div class="doctor-right">
+        <span class="badge">ON TIME GUARANTEE</span>
+        <div class="price">₹900</div>
+        <button class="consult-btn" onclick="loadAppointment('Dr. Anil George', '₹900')">Online Consult Available</button>
+      </div>
+    </div>
+
+    <!-- Doctor 5 -->
+    <div class="doctor-card">
+      <div class="doctor-left">
+        <img src="https://www.docgenie.in/assets/images/doctorspic/akshataGowdaDr.jpg" alt="Dr. Latha Menon" class="doctor-img">
+        <div class="doctor-details">
+          <h3>Dr. Latha Menon</h3>
+          <p>Diabetologist</p>
+          <p class="experience">7 YEARS • MBBS, Fellowship in Diabetology</p>
+          <p>Hyderabad</p>
+          <p class="clinic-info">Medimate 24|7 Clinic - Hyderabad</p>
+        </div>
+      </div>
+      <div class="doctor-right">
+        <span class="badge">ON TIME GUARANTEE</span>
+        <div class="price">₹720</div>
+        <button class="consult-btn" onclick="loadAppointment('Dr. Latha Menon', '₹720')">Online Consult Available</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Right side appointment panel -->
+  <div class="right-panel">
+    <iframe id="appointmentFrame" src=""></iframe>
+  </div>
+
+<script>
+  function loadAppointment(doctorName, price) {
+    const iframe = document.getElementById('appointmentFrame');
+    iframe.src = `appointment.html?doctor=${encodeURIComponent(doctorName)}&price=${encodeURIComponent(price)}`;
+  }
+</script>
+
+</body>
+</html>
